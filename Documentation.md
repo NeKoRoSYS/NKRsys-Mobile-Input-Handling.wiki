@@ -43,8 +43,6 @@ It's a list of all the scripts that are a part of the NeKoRoSYS's Mobile Input H
 
 </details>
 
-<br>
-
 - <details><summary>ControlButton</summary>
 
   - [**Implementation**](https://github.com/NeKoRoSYS/NKRsys-FPP-CC/blob/main/Assets/Project/Runtime/Scripts/Player/PlayerInput.cs)
