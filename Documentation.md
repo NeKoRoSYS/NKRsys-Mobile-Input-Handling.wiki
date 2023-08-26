@@ -6,7 +6,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS's Mobile Input H
 ## (5%) Input Management
 - <details><summary>EnhancedTouchInitializer</summary>
 
-  - [**Implementation**](https://github.com/NeKoRoSYS/NKRsys-MIH/blob/main/Scripts/New%20Input%20System/EnhancedTouchInitializer.cs)
+  - [**Implementation**](https://github.com/NeKoRoSYS/NKRsys-Mobile-Input-Handling/blob/main/Scripts/New%20Input%20System/EnhancedTouchInitializer.cs)
 
   - <details><summary>Initialization</summary>
 
@@ -20,7 +20,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS's Mobile Input H
 
 - <details><summary>ControlButton</summary>
 
-  - [**Implementation**](https://github.com/NeKoRoSYS/NKRsys-MIH/blob/main/Scripts/New%20Input%20System/ControlButton.cs)
+  - [**Implementation**](https://github.com/NeKoRoSYS/NKRsys-Mobile-Input-Handling/blob/main/Scripts/New%20Input%20System/ControlButton.cs)
 
   - <details><summary>Variables</summary>
 
