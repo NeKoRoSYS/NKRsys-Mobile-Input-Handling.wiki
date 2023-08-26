@@ -3,7 +3,7 @@ It's a list of all the scripts that are a part of the NeKoRoSYS's Mobile Input H
 
 <br>
 
-## Input Management
+## (5%) Input Management
 - <details><summary>EnhancedTouchInitializer</summary>
 
   - [**Implementation**](https://github.com/NeKoRoSYS/NKRsys-MIH/blob/main/Scripts/New%20Input%20System/EnhancedTouchInitializer.cs)
